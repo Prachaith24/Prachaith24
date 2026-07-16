@@ -1,4 +1,8 @@
-# Hi 👋 I'm Prachaith Manchikanti
+# 👋 Hi, I'm Prachaith Manchikanti
+
+### AI Engineer | Final Year B.Tech (CSE – Data Science)
+
+Building intelligent AI applications using Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), Semantic Search, and Vector Databases.
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Prachaith24&show_icons=true&theme=tokyonight" height="170"/>
