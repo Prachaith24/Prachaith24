@@ -5,11 +5,6 @@
 Building intelligent AI applications using Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), Semantic Search, and Vector Databases.
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Prachaith24&show_icons=true&theme=tokyonight" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prachaith24&layout=compact&theme=tokyonight" height="170"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Prachaith24&theme=tokyonight"/>
 </p>
 
